@@ -7,12 +7,12 @@ import (
 	"os"
 	"time"
 
-	"github.com/devthicket/willow/internal/camera"
-	"github.com/devthicket/willow/internal/input"
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/render"
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/camera"
+	"github.com/katzterd/willow/internal/input"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/render"
+	"github.com/katzterd/willow/internal/types"
 )
 
 const DefaultCommandCap = 4096

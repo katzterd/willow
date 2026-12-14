@@ -3,9 +3,9 @@ package mesh
 import (
 	"math"
 
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // RopeJoinMode controls how segments join in a Rope mesh.

@@ -3,7 +3,7 @@ package atlas
 import (
 	"testing"
 
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/types"
 )
 
 func TestNormalizePackerConfig_Defaults(t *testing.T) {

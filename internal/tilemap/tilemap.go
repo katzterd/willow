@@ -3,9 +3,9 @@ package tilemap
 import (
 	"math"
 
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // Function pointers wired by root to break dependency on Camera, Scene, etc.

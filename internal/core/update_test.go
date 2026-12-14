@@ -3,9 +3,9 @@ package core
 import (
 	"testing"
 
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/particle"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/particle"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // buildEmitterNode returns a particle node with an active emitter that spawns

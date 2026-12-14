@@ -24,10 +24,10 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/devthicket/willow"
-	"github.com/devthicket/willow/examples/demos/3d-raycaster-text/raycast"
 	"github.com/hajimehoshi/ebiten/v2"
 	"github.com/hajimehoshi/ebiten/v2/ebitenutil"
+	"github.com/katzterd/willow"
+	"github.com/katzterd/willow/examples/demos/3d-raycaster-text/raycast"
 	"github.com/tanema/gween/ease"
 )
 
@@ -250,7 +250,7 @@ const (
 )
 
 var minimapColors = [6]color.RGBA{
-	{},                                // 0: unused
+	{},                               // 0: unused
 	{R: 110, G: 110, B: 110, A: 217}, // 1
 	{R: 130, G: 70, B: 50, A: 217},   // 2
 	{R: 50, G: 80, B: 50, A: 217},    // 3

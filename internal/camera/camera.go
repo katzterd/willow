@@ -5,8 +5,8 @@ import (
 
 	"github.com/tanema/gween"
 
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // CameraMode describes the camera's active movement state.

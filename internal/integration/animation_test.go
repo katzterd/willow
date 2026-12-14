@@ -6,7 +6,7 @@ import (
 
 	"github.com/tanema/gween/ease"
 
-	. "github.com/devthicket/willow"
+	. "github.com/katzterd/willow"
 )
 
 func TestTweenPositionReachesTarget(t *testing.T) {

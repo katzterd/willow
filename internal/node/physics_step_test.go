@@ -6,9 +6,9 @@ import (
 	"math"
 	"testing"
 
-	"github.com/devthicket/willow/internal/physics"
-	"github.com/devthicket/willow/internal/types"
 	"github.com/jakecoffman/cp/v2"
+	"github.com/katzterd/willow/internal/physics"
+	"github.com/katzterd/willow/internal/types"
 )
 
 const stepDT = 1.0 / 60.0

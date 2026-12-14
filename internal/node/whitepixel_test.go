@@ -4,8 +4,8 @@ import (
 	"image/color"
 	"testing"
 
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // newWhitePixelSprite mirrors what willow.NewSprite does for an empty

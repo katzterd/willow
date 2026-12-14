@@ -1,8 +1,8 @@
 package render
 
 import (
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // SetCacheAsTree enables or disables subtree command caching on a node.

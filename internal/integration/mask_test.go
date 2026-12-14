@@ -5,7 +5,7 @@ import (
 
 	"github.com/hajimehoshi/ebiten/v2"
 
-	. "github.com/devthicket/willow"
+	. "github.com/katzterd/willow"
 )
 
 func TestSetMask(t *testing.T) {

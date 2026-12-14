@@ -7,7 +7,7 @@ import (
 	"log"
 	"math/rand/v2"
 
-	"github.com/devthicket/willow"
+	"github.com/katzterd/willow"
 )
 
 const (

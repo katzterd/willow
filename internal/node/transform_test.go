@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/types"
 )
 
 const epsilon = 1e-9

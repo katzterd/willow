@@ -1,9 +1,9 @@
 package camera
 
 import (
-	"github.com/devthicket/willow/internal/mesh"
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/mesh"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // NodeDimensions returns the width and height used for AABB culling.

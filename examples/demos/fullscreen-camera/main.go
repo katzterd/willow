@@ -27,9 +27,9 @@ import (
 	"image/color"
 	"log"
 
-	"github.com/devthicket/willow"
 	"github.com/hajimehoshi/ebiten/v2"
 	"github.com/hajimehoshi/ebiten/v2/ebitenutil"
+	"github.com/katzterd/willow"
 )
 
 const (

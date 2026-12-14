@@ -1,3 +1,3 @@
-module github.com/devthicket/willow/cmd/tileextrude
+module github.com/katzterd/willow/cmd/tileextrude
 
-go 1.24.0
+go 1.27.1

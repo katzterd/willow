@@ -1,9 +1,9 @@
 package render
 
 import (
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // Painter is the typed view onto the render pipeline passed to a Node's

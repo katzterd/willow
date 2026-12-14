@@ -3,8 +3,8 @@ package input
 import (
 	"testing"
 
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 func TestNewManager(t *testing.T) {

@@ -9,7 +9,7 @@ import (
 	"log"
 	"math"
 
-	"github.com/devthicket/willow"
+	"github.com/katzterd/willow"
 	"github.com/tanema/gween/ease"
 )
 

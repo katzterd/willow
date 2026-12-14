@@ -1,6 +1,6 @@
 package node
 
-import "github.com/devthicket/willow/internal/types"
+import "github.com/katzterd/willow/internal/types"
 
 // AnimationSequence defines a single named animation.
 type AnimationSequence struct {

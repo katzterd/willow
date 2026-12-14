@@ -4,16 +4,16 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/devthicket/willow/internal/atlas"
-	"github.com/devthicket/willow/internal/camera"
-	"github.com/devthicket/willow/internal/core"
-	"github.com/devthicket/willow/internal/mesh"
-	"github.com/devthicket/willow/internal/particle"
-	"github.com/devthicket/willow/internal/render"
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/atlas"
+	"github.com/katzterd/willow/internal/camera"
+	"github.com/katzterd/willow/internal/core"
+	"github.com/katzterd/willow/internal/mesh"
+	"github.com/katzterd/willow/internal/particle"
+	"github.com/katzterd/willow/internal/render"
+	"github.com/katzterd/willow/internal/types"
 
-	. "github.com/devthicket/willow"
+	. "github.com/katzterd/willow"
 )
 
 // ---------------------------------------------------------------------------

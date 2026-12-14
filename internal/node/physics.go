@@ -6,7 +6,7 @@ import (
 	"math"
 	"sync/atomic"
 
-	"github.com/devthicket/willow/internal/physics"
+	"github.com/katzterd/willow/internal/physics"
 )
 
 // physicsRoot bundles the cp-side PhysicsParent with node-side bookkeeping

@@ -6,8 +6,8 @@ import (
 
 	"github.com/tanema/gween/ease"
 
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 const epsilon = 1e-9

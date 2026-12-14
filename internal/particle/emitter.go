@@ -3,7 +3,7 @@ package particle
 import (
 	"math"
 
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // particle holds per-particle simulation state.

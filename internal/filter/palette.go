@@ -1,8 +1,8 @@
 package filter
 
 import (
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/types"
 )
 
 const paletteShaderSrc = `//kage:unit pixels
@@ -56,13 +56,13 @@ type PaletteFilter struct {
 	Palette      [256]types.Color
 	CycleOffset  float64
 	paletteTex   *ebiten.Image
-	paletteDirty  bool
-	texW, texH    int // current palette texture dimensions
-	uniforms      map[string]any
-	cycleBuf      [1]float32 // persistent buffer for CycleOffset uniform
-	cycleSlice    []float32  // persistent slice header into cycleBuf
-	shaderOp      ebiten.DrawRectShaderOptions
-	pixBuf        []byte // grows to match texture dimensions
+	paletteDirty bool
+	texW, texH   int // current palette texture dimensions
+	uniforms     map[string]any
+	cycleBuf     [1]float32 // persistent buffer for CycleOffset uniform
+	cycleSlice   []float32  // persistent slice header into cycleBuf
+	shaderOp     ebiten.DrawRectShaderOptions
+	pixBuf       []byte // grows to match texture dimensions
 }
 
 // NewPaletteFilter creates a palette filter with a default grayscale palette.

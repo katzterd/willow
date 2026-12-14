@@ -10,9 +10,9 @@ import (
 	"math"
 	"testing"
 
-	"github.com/devthicket/willow/internal/node"
+	"github.com/katzterd/willow/internal/node"
 
-	. "github.com/devthicket/willow"
+	. "github.com/katzterd/willow"
 )
 
 // --- TextBlock color tint ---

@@ -10,9 +10,9 @@ import (
 
 	"golang.org/x/image/font/gofont/goregular"
 
-	"github.com/devthicket/willow/cmd/fontgen/internal/bake"
-	"github.com/devthicket/willow/cmd/fontgen/internal/extract"
-	"github.com/devthicket/willow/cmd/fontgen/internal/info"
+	"github.com/katzterd/willow/cmd/fontgen/internal/bake"
+	"github.com/katzterd/willow/cmd/fontgen/internal/extract"
+	"github.com/katzterd/willow/cmd/fontgen/internal/info"
 )
 
 // ---------------------------------------------------------------------------

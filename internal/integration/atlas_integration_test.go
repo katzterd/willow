@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	. "github.com/devthicket/willow"
 	"github.com/hajimehoshi/ebiten/v2"
+	. "github.com/katzterd/willow"
 )
 
 // --- Test JSON fixtures ---

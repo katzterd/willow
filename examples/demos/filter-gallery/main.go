@@ -12,9 +12,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/devthicket/willow"
 	"github.com/hajimehoshi/ebiten/v2"
 	"github.com/hajimehoshi/ebiten/v2/ebitenutil"
+	"github.com/katzterd/willow"
 )
 
 var autotest = flag.String("autotest", "", "path to autotest JSON script")

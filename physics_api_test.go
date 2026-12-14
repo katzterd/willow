@@ -5,8 +5,8 @@ package willow_test
 import (
 	"testing"
 
-	"github.com/devthicket/willow"
 	"github.com/jakecoffman/cp/v2"
+	"github.com/katzterd/willow"
 )
 
 // TestPublicAPI_EnablePhysicsAndStep exercises the physics surface using

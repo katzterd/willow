@@ -1,8 +1,8 @@
 package render
 
 import (
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // CacheTreeData holds subtree command cache state. Allocated on first

@@ -18,8 +18,8 @@ import (
 	"math"
 	"math/rand/v2"
 
-	"github.com/devthicket/willow"
 	"github.com/jakecoffman/cp/v2"
+	"github.com/katzterd/willow"
 )
 
 const (

@@ -1,8 +1,8 @@
 package input
 
 import (
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // nodeContainsLocal tests whether (lx, ly) falls inside a node's hit region.

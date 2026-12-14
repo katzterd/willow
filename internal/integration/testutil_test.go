@@ -4,10 +4,10 @@ import (
 	"math"
 	"testing"
 
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/render"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/render"
 
-	. "github.com/devthicket/willow"
+	. "github.com/katzterd/willow"
 )
 
 // traverseScene runs the render pipeline traverse without needing an ebiten screen.

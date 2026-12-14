@@ -4,8 +4,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/types"
 )
 
 func TestColorMatrixFilter_Identity(t *testing.T) {

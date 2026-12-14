@@ -3,8 +3,8 @@
 package node
 
 import (
-	"github.com/devthicket/willow/internal/physics"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/physics"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // buildTree builds a flat tree of named container nodes from the given

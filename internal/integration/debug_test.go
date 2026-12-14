@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	. "github.com/devthicket/willow"
-	"github.com/devthicket/willow/internal/node"
+	. "github.com/katzterd/willow"
+	"github.com/katzterd/willow/internal/node"
 )
 
 // ---- Debug mode tests ------------------------------------------------------

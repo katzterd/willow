@@ -5,7 +5,7 @@ import (
 
 	"github.com/hajimehoshi/ebiten/v2"
 
-	. "github.com/devthicket/willow"
+	. "github.com/katzterd/willow"
 )
 
 // TestCustomPaint_ReplacesDefault verifies that when a handler does NOT call

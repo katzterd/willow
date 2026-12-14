@@ -4,9 +4,9 @@ import (
 	"math"
 	"testing"
 
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/render"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/render"
+	"github.com/katzterd/willow/internal/types"
 )
 
 func TestNewScene(t *testing.T) {

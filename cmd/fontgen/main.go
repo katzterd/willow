@@ -41,11 +41,11 @@ import (
 
 	"golang.org/x/image/font/sfnt"
 
-	"github.com/devthicket/willow/cmd/fontgen/internal/bake"
-	"github.com/devthicket/willow/cmd/fontgen/internal/discovery"
-	"github.com/devthicket/willow/cmd/fontgen/internal/extract"
-	"github.com/devthicket/willow/cmd/fontgen/internal/info"
-	"github.com/devthicket/willow/cmd/fontgen/internal/wizard"
+	"github.com/katzterd/willow/cmd/fontgen/internal/bake"
+	"github.com/katzterd/willow/cmd/fontgen/internal/discovery"
+	"github.com/katzterd/willow/cmd/fontgen/internal/extract"
+	"github.com/katzterd/willow/cmd/fontgen/internal/info"
+	"github.com/katzterd/willow/cmd/fontgen/internal/wizard"
 )
 
 const banner = `fontgen — Signed Distance Field (SDF) Font Generator

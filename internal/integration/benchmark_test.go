@@ -5,11 +5,11 @@ import (
 	"math"
 	"testing"
 
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/render"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/render"
 
-	. "github.com/devthicket/willow"
+	. "github.com/katzterd/willow"
 )
 
 // setupBenchScene creates a Scene with n sprite nodes for benchmark use.

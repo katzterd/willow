@@ -1,11 +1,11 @@
 package node
 
 import (
-	"github.com/devthicket/willow/internal/particle"
-	"github.com/devthicket/willow/internal/physics"
-	"github.com/devthicket/willow/internal/text"
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/particle"
+	"github.com/katzterd/willow/internal/physics"
+	"github.com/katzterd/willow/internal/text"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // --- Package-level hooks (wired by root/core init) ---

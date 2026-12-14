@@ -3,10 +3,10 @@ package integration
 import (
 	"testing"
 
-	. "github.com/devthicket/willow"
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/render"
 	"github.com/hajimehoshi/ebiten/v2"
+	. "github.com/katzterd/willow"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/render"
 )
 
 func TestNewRenderTextureDimensions(t *testing.T) {

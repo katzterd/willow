@@ -26,9 +26,9 @@ import (
 	"log"
 	"math"
 
-	"github.com/devthicket/willow"
 	"github.com/hajimehoshi/ebiten/v2"
 	"github.com/hajimehoshi/ebiten/v2/ebitenutil"
+	"github.com/katzterd/willow"
 	"github.com/tanema/gween/ease"
 )
 

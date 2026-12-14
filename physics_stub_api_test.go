@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/devthicket/willow"
+	"github.com/katzterd/willow"
 )
 
 // In the default build (no -tags physics) the physics package is the stub:

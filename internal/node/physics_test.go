@@ -5,9 +5,9 @@ package node
 import (
 	"testing"
 
-	"github.com/devthicket/willow/internal/physics"
-	"github.com/devthicket/willow/internal/types"
 	"github.com/jakecoffman/cp/v2"
+	"github.com/katzterd/willow/internal/physics"
+	"github.com/katzterd/willow/internal/types"
 )
 
 func countBodies(p *physics.PhysicsParent) int {

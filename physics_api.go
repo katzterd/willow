@@ -1,6 +1,6 @@
 package willow
 
-import "github.com/devthicket/willow/internal/physics"
+import "github.com/katzterd/willow/internal/physics"
 
 // ---------------------------------------------------------------------------
 // Physics (internal/physics)

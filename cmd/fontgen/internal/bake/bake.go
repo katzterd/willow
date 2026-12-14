@@ -14,13 +14,13 @@ import (
 	"strconv"
 	"unicode/utf8"
 
-	"github.com/devthicket/willow"
+	"github.com/katzterd/willow"
 	xfont "golang.org/x/image/font"
 	"golang.org/x/image/font/opentype"
 	"golang.org/x/image/font/sfnt"
 	"golang.org/x/image/math/fixed"
 
-	"github.com/devthicket/willow/cmd/fontgen/internal/kerning"
+	"github.com/katzterd/willow/cmd/fontgen/internal/kerning"
 )
 
 // StyleData holds the TTF bytes and label for one font variant.

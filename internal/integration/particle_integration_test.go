@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	. "github.com/devthicket/willow"
+	. "github.com/katzterd/willow"
 )
 
 func defaultTestConfig(max int) EmitterConfig {

@@ -1,8 +1,8 @@
 package core
 
 import (
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // UpdateNodesAndParticles walks the tree depth-first, calling OnUpdate callbacks

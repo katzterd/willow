@@ -28,8 +28,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/devthicket/willow"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow"
 )
 
 // runtimeCaller is an alias so dumpCamera can call runtime.Caller without

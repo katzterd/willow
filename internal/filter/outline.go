@@ -1,8 +1,8 @@
 package filter
 
 import (
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // --- Circular distance outline shader (thickness ≤ 6) ---

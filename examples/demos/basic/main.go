@@ -7,7 +7,7 @@ import (
 	"flag"
 	"log"
 
-	"github.com/devthicket/willow"
+	"github.com/katzterd/willow"
 )
 
 const (

@@ -13,8 +13,8 @@ import (
 
 	tiled "github.com/lafriks/go-tiled"
 
-	"github.com/devthicket/willow"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow"
 )
 
 func main() {

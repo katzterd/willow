@@ -1,7 +1,7 @@
 package core
 
 import (
-	"github.com/devthicket/willow/internal/node"
+	"github.com/katzterd/willow/internal/node"
 	"github.com/tanema/gween"
 )
 

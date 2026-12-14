@@ -1,9 +1,9 @@
 package tilemap
 
 import (
-	"github.com/devthicket/willow/internal/camera"
-	"github.com/devthicket/willow/internal/render"
-	"github.com/devthicket/willow/internal/types"
+	"github.com/katzterd/willow/internal/camera"
+	"github.com/katzterd/willow/internal/render"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // EmitTilemapCommands transforms tile vertices into screen space and appends

@@ -6,20 +6,20 @@ import (
 	"math"
 	"os"
 
-	"github.com/devthicket/willow/internal/atlas"
-	"github.com/devthicket/willow/internal/camera"
-	"github.com/devthicket/willow/internal/core"
-	"github.com/devthicket/willow/internal/filter"
-	"github.com/devthicket/willow/internal/input"
-	"github.com/devthicket/willow/internal/lighting"
-	"github.com/devthicket/willow/internal/mesh"
-	"github.com/devthicket/willow/internal/node"
-	"github.com/devthicket/willow/internal/particle"
-	"github.com/devthicket/willow/internal/render"
-	"github.com/devthicket/willow/internal/text"
-	"github.com/devthicket/willow/internal/tilemap"
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/atlas"
+	"github.com/katzterd/willow/internal/camera"
+	"github.com/katzterd/willow/internal/core"
+	"github.com/katzterd/willow/internal/filter"
+	"github.com/katzterd/willow/internal/input"
+	"github.com/katzterd/willow/internal/lighting"
+	"github.com/katzterd/willow/internal/mesh"
+	"github.com/katzterd/willow/internal/node"
+	"github.com/katzterd/willow/internal/particle"
+	"github.com/katzterd/willow/internal/render"
+	"github.com/katzterd/willow/internal/text"
+	"github.com/katzterd/willow/internal/tilemap"
+	"github.com/katzterd/willow/internal/types"
 	"github.com/tanema/gween/ease"
 )
 
@@ -1226,4 +1226,3 @@ func (g *managerShell) Draw(screen *ebiten.Image) {
 		cur.PostDrawFunc(screen)
 	}
 }
-

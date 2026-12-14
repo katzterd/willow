@@ -1,6 +1,6 @@
 package core
 
-import "github.com/devthicket/willow/internal/node"
+import "github.com/katzterd/willow/internal/node"
 
 // PropagateScene recursively sets the scene back-pointer on n and all
 // descendants, firing node lifecycle hooks on the scene-membership transition:

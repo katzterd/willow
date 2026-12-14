@@ -3,8 +3,8 @@ package filter
 import (
 	"testing"
 
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // oldOutlineApply reproduces the original 9-DrawImage stamp approach.
@@ -75,12 +75,12 @@ func benchNewOutline(b *testing.B, size, thickness int) {
 }
 
 // 64×64, thickness 2 (circular path)
-func BenchmarkOutlineOld_64_T2(b *testing.B)  { benchOldOutline(b, 64, 2) }
-func BenchmarkOutlineNew_64_T2(b *testing.B)  { benchNewOutline(b, 64, 2) }
+func BenchmarkOutlineOld_64_T2(b *testing.B) { benchOldOutline(b, 64, 2) }
+func BenchmarkOutlineNew_64_T2(b *testing.B) { benchNewOutline(b, 64, 2) }
 
 // 64×64, thickness 4 (circular path)
-func BenchmarkOutlineOld_64_T4(b *testing.B)  { benchOldOutline(b, 64, 4) }
-func BenchmarkOutlineNew_64_T4(b *testing.B)  { benchNewOutline(b, 64, 4) }
+func BenchmarkOutlineOld_64_T4(b *testing.B) { benchOldOutline(b, 64, 4) }
+func BenchmarkOutlineNew_64_T4(b *testing.B) { benchNewOutline(b, 64, 4) }
 
 // 128×128, thickness 8 (separable path)
 func BenchmarkOutlineOld_128_T8(b *testing.B) { benchOldOutline(b, 128, 8) }

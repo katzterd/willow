@@ -10,8 +10,8 @@ import (
 
 	"github.com/charmbracelet/huh"
 
-	"github.com/devthicket/willow/cmd/fontgen/internal/bake"
-	"github.com/devthicket/willow/cmd/fontgen/internal/discovery"
+	"github.com/katzterd/willow/cmd/fontgen/internal/bake"
+	"github.com/katzterd/willow/cmd/fontgen/internal/discovery"
 )
 
 // Config holds the resolved wizard choices before baking.

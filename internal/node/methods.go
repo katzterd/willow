@@ -3,9 +3,9 @@ package node
 import (
 	"sync/atomic"
 
-	"github.com/devthicket/willow/internal/text"
-	"github.com/devthicket/willow/internal/types"
 	"github.com/hajimehoshi/ebiten/v2"
+	"github.com/katzterd/willow/internal/text"
+	"github.com/katzterd/willow/internal/types"
 )
 
 // --- Getters ---
